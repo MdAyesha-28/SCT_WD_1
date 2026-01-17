@@ -1,2 +1,7 @@
 # SCT_WD_1
-Currently working as a Web Development Intern at SkillCraft Technology, where I am actively building and strengthening my practical skills by completing real-world tasks and projects.
+Task 01 – Responsive Landing Page
+Build a fixed-position navigation menu that:
+1. Changes color/style on scroll.
+2. Changes color/style on hover.
+3. Remains visible across all pages.
+SkillCraft Technology – Web Development Tasks (HTML, CSS, JavaScript)
